@@ -41,7 +41,7 @@ namespace ListBox
                     pictureBoxanimales.Image = Image.FromFile("C:\\Users\\MiniLab-ing03\\source\\repos\\ListBox\\ListBox\\loro.jpg");
                     break;
                 case "conejo":
-                    pictureBoxanimales.Image = Image.FromFile("C:\\Users\\MiniLab-ing03\\source\\repos\\ListBox\\ListBox\\conejos.jpg");
+                    pictureBoxanimales.Image = Image.FromFile("C:\\Users\\MiniLab-ing03\\source\\repos\\ListBox\\ListBox\\elconejo.jpg");
                     break;
                 case "raton":
                     pictureBoxanimales.Image = Image.FromFile("C:\\Users\\MiniLab-ing03\\source\\repos\\ListBox\\ListBox\\raton.jpg");
