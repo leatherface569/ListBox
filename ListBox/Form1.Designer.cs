@@ -44,7 +44,7 @@
             // 
             // pictureBoxanimales
             // 
-            this.pictureBoxanimales.Location = new System.Drawing.Point(117, 168);
+            this.pictureBoxanimales.Location = new System.Drawing.Point(117, 163);
             this.pictureBoxanimales.Name = "pictureBoxanimales";
             this.pictureBoxanimales.Size = new System.Drawing.Size(120, 154);
             this.pictureBoxanimales.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
